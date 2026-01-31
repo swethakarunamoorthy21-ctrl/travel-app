@@ -1,0 +1,227 @@
+{
+  "destinations": [
+    {
+      "id": "tamilnadu",
+      "name": "Tamil Nadu",
+      "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220",
+      "places": [
+        {
+          "id": "ooty",
+          "name": "Ooty",
+          "image": "https://images.unsplash.com/photo-1610641818989-c2051b5e2cfd",
+          "desc": "Ooty is a scenic hill station known for tea gardens and cool climate. It is ideal for relaxation and nature lovers. The town offers peaceful surroundings.",
+          "location": "Nilgiris, Tamil Nadu",
+          "time": "October to June",
+          "contact": "+91 9876543210"
+        },
+        {
+          "id": "kodaikanal",
+          "name": "Kodaikanal",
+          "image": "https://images.unsplash.com/photo-1600402807954-c4b6a3f2c2f0",
+          "desc": "Kodaikanal is called the Princess of Hill Stations. It is famous for lakes and waterfalls. The climate remains pleasant throughout the year.",
+          "location": "Dindigul, Tamil Nadu",
+          "time": "September to May",
+          "contact": "+91 9876543211"
+        },
+        {
+          "id": "madurai",
+          "name": "Madurai",
+          "image": "https://images.unsplash.com/photo-1630332458166-9b25f4c4c92e",
+          "desc": "Madurai is one of the oldest cities in India. It is famous for Meenakshi Temple and Tamil culture. The city reflects rich heritage.",
+          "location": "Madurai, Tamil Nadu",
+          "time": "October to March",
+          "contact": "+91 9876543212"
+        },
+        {
+          "id": "rameshwaram",
+          "name": "Rameshwaram",
+          "image": "https://images.unsplash.com/photo-1621330396173-1b1f9e0c1b92",
+          "desc": "Rameshwaram is a sacred pilgrimage site. It is known for Ramanathaswamy Temple and calm beaches. The place has religious importance.",
+          "location": "Ramanathapuram, Tamil Nadu",
+          "time": "October to April",
+          "contact": "+91 9876543213"
+        }
+      ]
+    },
+
+    {
+      "id": "kerala",
+      "name": "Kerala",
+      "image": "https://images.unsplash.com/photo-1589308078055-918f1f5b48d3",
+      "places": [
+        {
+          "id": "alleppey",
+          "name": "Aalleppey.jpglleppey",
+          "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944",
+          "desc": "Alleppey is famous for backwaters and houseboats. It offers a peaceful travel experience. Ideal for nature lovers.",
+          "location": "Alappuzha, Kerala",
+          "time": "September to March",
+          "contact": "+91 9000000001"
+        },
+        {
+          "id": "munnar",
+          "name": "Munnar",
+          "image": "https://images.unsplash.com/photo-1610641818989-9bce1e3da893",
+          "desc": "Munnar is a hill station known for tea plantations. It has cool climate and scenic views. Perfect for hill trips.",
+          "location": "Idukki, Kerala",
+          "time": "October to March",
+          "contact": "+91 9000000002"
+        },
+        {
+          "id": "kovalam",
+          "name": "Kovalam",
+          "image": "https://images.unsplash.com/photo-1618141089622-98d8a20b7c11",
+          "desc": "Kovalam is a famous beach destination. It is known for lighthouse beach and Ayurveda. Sunsets are beautiful here.",
+          "location": "Thiruvananthapuram, Kerala",
+          "time": "October to February",
+          "contact": "+91 9000000003"
+        },
+        {
+          "id": "thekkady",
+          "name": "Thekkady",
+          "image": "https://images.unsplash.com/photo-1626501641600-6e6f1e6d9b33",
+          "desc": "Thekkady is known for wildlife sanctuary. It offers jungle safari and boating. A great place for adventure.",
+          "location": "Idukki, Kerala",
+          "time": "September to April",
+          "contact": "+91 9000000004"
+        }
+      ]
+    },
+     {
+       "id": "goa",
+       "name": "Goa",
+       "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+       "places":[
+         {
+         "id": "baga",
+         "name": "Baga Beach",
+         "image": "https://images.unsplash.com/photo-1614085618705-cc72e23f7123",
+         "desc": "Baga Beach is famous for nightlife and beach parties. It is popular for water sports and seafood. Tourists enjoy vibrant evenings here.",
+         "location": "North Goa",
+         "time": "October to March",
+         "contact": "+91 9012345671"
+       },
+       {
+         "id": "calangute",
+         "name": "Calangute Beach",
+         "image": "https://images.unsplash.com/photo-1618901185975-d59f709b3c3e",
+         "desc": "Calangute is known as the Queen of Beaches. It is one of the busiest beaches in Goa. Shopping and beach walks are popular here.",
+         "location": "North Goa",
+         "time": "October to March",
+         "contact": "+91 9012345672"
+        },
+        {
+          "id": "fortaguada",
+          "name": "Fort Aguada",
+          "image": "https://images.unsplash.com/photo-1614264910868-cb0e4a12c2f5",
+          "desc": "Fort Aguada is a historic Portuguese fort. It offers panoramic sea views. A popular spot for photography.",
+          "location": "Sinquerim, Goa",
+          "time": "November to February",
+          "contact": "+91 9012345673"
+         },
+         {
+           "id": "dudhsagar",
+           "name": "Dudhsagar Falls",
+           "image": "https://images.unsplash.com/photo-1616832880334-b1004d9808da",
+           "desc": "Dudhsagar Falls is one of the tallest waterfalls in India. Surrounded by lush forests. Best visited during monsoon.",
+           "location": "Mollem, Goa",
+           "time": "July to October",
+           "contact": "+91 9012345674"
+         }
+        ]
+      },
+  
+    
+     {
+      "id": "jaipur",
+      "name": "Jaipur",
+      "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5",
+      "places":  
+       [
+          {
+            "id": "hawamahal",
+            "name": "Hawa Mahal",
+            "image": "https://images.unsplash.com/photo-1610364597611-93d8c3fa3d9b",
+            "desc": "Hawa Mahal is known as the Palace of Winds. It has unique pink architecture. One of Jaipur’s main attractions.",
+            "location": "Jaipur, Rajasthan",
+            "time": "October to March",
+            "contact": "+91 9023456711"
+          },
+           {
+             "id": "amerfort",
+             "name": "Amer Fort",
+             "image": "https://images.unsplash.com/photo-1600607686527-6fb8868d9e2d",
+             "desc": "Amer Fort is a majestic fort built on a hill. It reflects royal Rajput architecture. Famous for light and sound show.",
+             "location": "Amer, Jaipur",
+             "time": "October to March",
+             "contact": "+91 9023456712"
+           },
+           {
+             "id": "citypalace",
+             "name": "City Palace",
+             "image": "https://images.unsplash.com/photo-1627894484158-3b45c7b2b1fd",
+             "desc": "City Palace is a royal residence. It showcases museums and courtyards. Represents Jaipur’s rich heritage.",
+             "location": "Jaipur, Rajasthan",
+             "time": "October to March",
+             "contact": "+91 9023456713"
+           },
+            {
+              "id": "jalmahal",
+              "name": "Jal Mahal",
+              "image": "https://images.unsplash.com/photo-1603262110263-fb0112e7cc33",
+              "desc": "Jal Mahal is a palace located in the middle of a lake. It offers beautiful sunset views. A peaceful tourist spot.",
+              "location": "Man Sagar Lake, Jaipur",
+              "time": "October to March",
+              "contact": "+91 9023456714"
+    }
+  ]
+},
+{
+  "id": "manali",
+  "name": "Manali",
+  "image": "https://images.unsplash.com/photo-1548013146-72479768bada",
+  "places": [
+    {
+      "id": "solang",
+      "name": "Solang Valley",
+      "image": "https://images.unsplash.com/photo-1614597396930-7b87fcd6c1f1",
+      "desc": "Solang Valley is famous for adventure sports. Activities include skiing and paragliding. A major tourist attraction.",
+      "location": "Near Manali, Himachal Pradesh",
+      "time": "December to February",
+      "contact": "+91 9034567891"
+    },
+    {
+      "id": "hadimba",
+      "name": "Hadimba Temple",
+      "image": "https://images.unsplash.com/photo-1621330396173-4b8b8d9c35f5",
+      "desc": "Hadimba Temple is an ancient wooden temple. Surrounded by cedar forest. Known for peaceful environment.",
+      "location": "Manali, Himachal Pradesh",
+      "time": "March to October",
+      "contact": "+91 9034567892"
+    },
+    {
+      "id": "oldmanali",
+      "name": "Old Manali",
+      "image": "https://images.unsplash.com/photo-1600402807954-2b71b10e8d8c",
+      "desc": "Old Manali offers calm vibes and cafes. It is popular among backpackers. Ideal for relaxed travel.",
+      "location": "Manali, Himachal Pradesh",
+      "time": "April to June",
+      "contact": "+91 9034567893"
+    },
+    {
+      "id": "rohtang",
+      "name": "Rohtang Pass",
+      "image": "https://images.unsplash.com/photo-1610878180933-123ae6f9f6b7",
+      "desc": "Rohtang Pass is known for snow views. It connects Manali to Lahaul valley. A thrilling mountain experience.",
+      "location": "Near Manali, Himachal Pradesh",
+      "time": "May to October",
+      "contact": "+91 9034567894"
+    }
+  ]
+}
+  ]
+}
+
+
+
+    
